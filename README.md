@@ -1,4 +1,4 @@
-# McLauncher (Personal Build)
+# MyMinecraftLauncher (Personal Build)
 
 A personal, non-commercial desktop Minecraft launcher for **Windows**, built on top of the
 open-source PCL2 (Plain Craft Launcher 2) codebase.
